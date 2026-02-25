@@ -1,0 +1,9 @@
+1d68e9a1cde5f6075e37cd7496f6a1e4 *DESCRIPTION
+3802e45b0992044cc294f45bf5caafe0 *LICENSE
+564bcd1cac413a5612d39100d5c64d7d *NAMESPACE
+3fae29fd5fa1b97bac8db71a294f0b4c *R/dress.R
+d393fbbac45cab19c93b8d428b2c32ab *man/dress_fit.Rd
+990f30a16d6319b5ab3e7e6731cabeae *src/Makevars
+c4f54eb32d2c67b6ae0af99444b3dc21 *src/dress.c
+5037a1c21157d998013e5f547a1dc311 *src/dress/dress.h
+70eec331190b5ee26afd6363deb0f00a *src/dress_r.c
